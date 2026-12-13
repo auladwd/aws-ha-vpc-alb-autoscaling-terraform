@@ -1,4 +1,4 @@
-# Project 03: High-Availability VPC, ALB & EC2 Auto Scaling
+# High-Availability VPC, ALB & EC2 Auto Scaling
 
 A multi-AZ, self-healing web architecture on **AWS Free Tier** provisioned with **Terraform**. It includes a custom VPC, public subnets across multiple Availability Zones, an Application Load Balancer (ALB), an EC2 Auto Scaling Group (ASG) with CPU target tracking, **IMDSv2** enforcement, and **SSH-less administration via AWS Systems Manager (SSM) Session Manager**.
 
